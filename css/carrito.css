@@ -1,0 +1,280 @@
+/*==============================
+        CHECKOUT
+==============================*/
+
+.checkout{
+    background:#f5f5f5;
+    min-height:100vh;
+    padding:140px 0 80px;
+    font-family:'Poppins',sans-serif;
+}
+
+.checkout__title{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:50px;
+    color:#333;
+}
+
+.checkout__container{
+    display:grid;
+    grid-template-columns:380px 1fr;
+    gap:40px;
+}
+
+/*==============================
+        TARJETA PRODUCTO
+==============================*/
+
+.summary{
+    background:#fff;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    height:fit-content;
+}
+
+.summary__title{
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+.summary__product{
+    text-align:center;
+}
+
+.summary__image{
+    width:220px;
+    margin:20px auto;
+    display:block;
+    transition:.4s;
+}
+
+.summary__image:hover{
+    transform:scale(1.08);
+}
+
+.summary__quantity{
+    margin:35px 0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+/* Botones + y - */
+
+#minus,
+#plus{
+
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#FFBF69;
+    cursor:pointer;
+    font-size:28px;
+    font-weight:bold;
+    transition:.3s;
+
+}
+
+#minus:hover,
+#plus:hover{
+
+    background:#ff9d2d;
+    transform:scale(1.1);
+
+}
+
+#quantity{
+
+    font-size:24px;
+    font-weight:bold;
+    min-width:30px;
+    text-align:center;
+
+}
+
+.summary__total{
+
+    margin-top:30px;
+    border-top:2px solid #eee;
+    padding-top:25px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.summary__total h3{
+
+    font-size:22px;
+
+}
+
+#total{
+
+    color:#ff6b00;
+    font-size:28px;
+    font-weight:bold;
+
+}
+
+/*==============================
+            FORMULARIO
+==============================*/
+
+.form{
+
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.form__title{
+
+    font-size:32px;
+    margin-bottom:25px;
+
+}
+
+/* Todos los inputs */
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="tel"]{
+
+    width:100%;
+    padding:16px;
+    margin-bottom:18px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    transition:.3s;
+
+}
+
+.form input[type="text"]:focus,
+.form input[type="email"]:focus,
+.form input[type="tel"]:focus{
+
+    outline:none;
+    border-color:#FFBF69;
+    box-shadow:0 0 10px rgba(255,191,105,.4);
+
+}
+
+.form h3{
+
+    margin:25px 0 15px;
+    font-size:22px;
+
+}
+
+.form label{
+
+    display:block;
+    margin-bottom:12px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+.terms{
+
+    margin-top:25px;
+
+}
+
+.form__button{
+
+    width:100%;
+    margin-top:30px;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:#FFBF69;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.form__button:hover{
+
+    background:#ff9d2d;
+    transform:translateY(-3px);
+
+}
+
+.form__button:active{
+
+    transform:scale(.97);
+
+}
+
+/*==============================
+        RESPONSIVE
+==============================*/
+
+@media(max-width:900px){
+
+.checkout__container{
+
+    grid-template-columns:1fr;
+
+}
+
+.summary{
+
+    order:2;
+
+}
+
+.form{
+
+    order:1;
+
+}
+
+.checkout__title{
+
+    font-size:38px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.checkout{
+
+    padding:120px 20px 50px;
+
+}
+
+.summary,
+.form{
+
+    padding:25px;
+
+}
+
+.summary__image{
+
+    width:170px;
+
+}
+
+.checkout__title{
+
+    font-size:30px;
+
+}
+
+}

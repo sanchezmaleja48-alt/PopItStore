@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pop It Store</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container header__container">
+
+        <a href="#" class="header__logo">
+            POP IT STORE
+        </a>
+
+        <button class="header__toggle" id="menu-toggle">
+            ☰
+        </button>
+
+        <nav class="header__nav">
+
+            <ul class="header__menu">
+
+                <li class="header__item">
+                    <a href="#about" class="header__link">Nosotros</a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#products" class="header__link">Productos</a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#rules" class="header__link">Reglas</a>
+                </li>
+
+                <li class="header__item">
+                    <a href="#contact" class="header__link">Contacto</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<section class="hero">
+
+    <div class="container hero__container">
+
+        <div class="hero__content">
+
+            <h1 class="hero__title">
+                POP IT!
+            </h1>
+
+            <p class="hero__description">
+                ¡El mejor juguete antiestrés para divertirte durante horas!
+            </p>
+
+            <a href="carrito.html?producto=redondo" class="hero__button">
+                Comprar
+            </a>
+
+        </div>
+
+        <div class="hero__image">
+
+            <img src="images/background.png" alt="Pop It">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about reveal" id="about">
+
+    <div class="container">
+
+        <h2 class="about__title">
+            ¿Qué es Pop It?
+        </h2>
+
+        <p class="about__text">
+
+            Pop It es un juguete antiestrés hecho de silicona con pequeñas burbujas
+            que pueden presionarse una y otra vez. Es ideal para relajarse,
+            reducir el estrés y mejorar la concentración mientras te diviertes.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="products reveal" id="products">
+
+    <div class="container">
+
+        <h2 class="products__title">
+            Elige tu Pop It
+        </h2>
+
+        <div class="products__cards">
+
+            <article class="product">
+
+                <img src="images/square.png" alt="Pop It Cuadrado" class="product__image">
+
+                <h3 class="product__name">
+                    Pop It Cuadrado
+                </h3>
+
+                <a href="carrito.html?producto=cuadrado" class="product__button">
+                    Comprar
+                </a>
+
+            </article>
+
+            <article class="product">
+
+                <img src="images/amongus.png" alt="Pop It Among Us" class="product__image">
+
+                <h3 class="product__name">
+                    Pop It Among Us
+                </h3>
+
+                <a href="carrito.html?producto=amongus" class="product__button">
+                    Comprar
+                </a>
+
+            </article>
+
+            <article class="product">
+
+                <img src="images/round.png" alt="Pop It Redondo" class="product__image">
+
+                <h3 class="product__name">
+                    Pop It Redondo
+                </h3>
+
+                <a href="carrito.html?producto=redondo" class="product__button">
+                    Comprar
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="rules reveal" id="rules">
+
+    <div class="container rules__container">
+
+        <div class="rules__content">
+
+            <h2 class="rules__title">
+                Reglas del juego
+            </h2>
+
+            <p class="rules__text">
+
+                Los jugadores se turnan para presionar una o varias burbujas conectadas entre sí.
+                Pueden presionar tantas como quieran, siempre en una misma línea.
+                El jugador que presione la última burbuja pierde la partida.
+
+            </p>
+
+        </div>
+
+        <div class="rules__image">
+
+            <img src="images/photo.jpg" alt="Jugando con Pop It">
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer" id="contact">
+
+    <div class="container footer__container">
+
+        <h2 class="footer__logo">
+            POP IT STORE
+        </h2>
+
+        <ul class="footer__menu">
+
+            <li class="footer__item">
+                <a href="#" class="footer__link">Métodos de pago</a>
+            </li>
+
+            <li class="footer__item">
+                <a href="#" class="footer__link">Envíos</a>
+            </li>
+
+            <li class="footer__item">
+                <a href="#" class="footer__link">Mayoristas</a>
+            </li>
+
+            <li class="footer__item">
+                <a href="#" class="footer__link">Contacto</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
